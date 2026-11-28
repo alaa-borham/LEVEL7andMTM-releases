@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.334",
- "notes": "أيقونة البرنامج الجديدة (LEVEL7 CAD): النافذة وشريط المهام والاختصارات وشاشة البدء",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.334/app",
+ "version": "0.9.335",
+ "notes": "الشعار المعتمد أيقونةً للبرنامج (LEVEL7 CAD، واضح بحجم سطح المكتب)",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.335/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,18 +16,18 @@
   },
   {
    "path": "README.md",
-   "sha256": "7a2522b25f70a25eef20817a8e24741bd3879546cd7149743d715376a1539e29",
-   "size": 217985
+   "sha256": "411276fd276295c24d398c39eaf954c2cd96729d8eb586de924697fcebbbe63a",
+   "size": 218154
   },
   {
    "path": "assets/icon.ico",
-   "sha256": "04b344ad3c75492c4a7e5a76a924641d7ae77b85b90919e5e2e4bdc9fb95d93a",
-   "size": 157430
+   "sha256": "5d86025520f2e955d8c1bbe260367e84d91241219cffdbefc05bdca1b7312c2b",
+   "size": 156924
   },
   {
    "path": "assets/icon.png",
-   "sha256": "e458a5fbbedcf30e0bda349ace6696d81a84309b49d59901bb6d7e1de77222c3",
-   "size": 104729
+   "sha256": "35f82a99e6b4e85ffa8f7f72918123a726f4be917429363f6b7f3c21c5c1d380",
+   "size": 104364
   },
   {
    "path": "assets/icon.svg",
@@ -256,7 +256,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "9231defc207f5700ed7fc31049de12cdf0bd792269782f9ca63ca4fbe31dc73e",
+   "sha256": "07227a83289022837aceba836966d33171da7c8f34092d3fca306a19cdcdc9d2",
    "size": 301
   },
   {
