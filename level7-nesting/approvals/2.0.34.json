@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.34",
+ "notes": "LEVEL7 Nesting: the owner's approved logo as the program icon (clear at desktop size) [skip ci]\r\n\r\n\r\n",
+ "approved": "2026-11-28T21:48:15.198Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.34-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.34/LEVEL7Nesting-2.0.34-Setup.exe",
+  "sha256": "bc3df196024578ed0c95600e74a45396ceabc63e4199ab93ec3cc9cc69b2e3f1",
+  "size": 56616210
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.34\",\"sha256\":\"bc3df196024578ed0c95600e74a45396ceabc63e4199ab93ec3cc9cc69b2e3f1\",\"size\":56616210,\"approved\":\"2026-11-28T21:48:15.198Z\"}",
+  "sig": "YuSqUnpSPd2+ShM9HR5it7IoP/8sapMTZNIND6aLqmSPh0jFHuOHrFwzbPymVoMrMUoHIopfXYMSwHAmMWkiDQ=="
+ }
+}
