@@ -52,6 +52,8 @@ Name: "{autodesktop}\LEVEL7 and MTM"; Filename: "{app}\LEVEL7 and MTM.exe"
 [Run]
 ; Windows' sandbox may read the program's folder (otherwise the program does not start in some folders)
 Filename: "{sys}\icacls.exe"; Parameters: """{app}"" /grant ""*S-1-15-2-1:(OI)(CI)(RX)"" /T /Q"; Flags: runhidden waituntilterminated
+; the icons on the desktop / taskbar / Start menu: Windows keeps the old pictures until its icon cache is refreshed (the owner: the icons did not change after the update)
+Filename: "{sys}\ie4uinit.exe"; Parameters: "-show"; Flags: runhidden nowait skipifdoesntexist runasoriginaluser
 Filename: "{app}\LEVEL7 and MTM.exe"; Description: "{cm:LaunchProgram,LEVEL7 and MTM}"; Flags: nowait postinstall skipifsilent
 ; the program's own update (started with /SILENT /LAUNCH=1): start it again
 Filename: "{app}\LEVEL7 and MTM.exe"; Flags: nowait runasoriginaluser; Check: LaunchAfterUpdate
