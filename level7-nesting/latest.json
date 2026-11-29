@@ -1,17 +1,17 @@
 {
  "product": "LEVEL7 Nesting",
  "app": "nesting",
- "version": "2.0.34",
- "notes": "LEVEL7 Nesting: the owner's approved logo as the program icon (clear at desktop size) [skip ci]\r\n\r\n\r\n",
- "approved": "2026-11-28T21:48:15.198Z",
+ "version": "2.0.36",
+ "notes": "Nesting: the owner's new moving logo on the empty main page (72 frames, 440 px) [skip ci]\r\n\r\n\r\n",
+ "approved": "2026-11-29T05:43:56.557Z",
  "setup": {
-  "name": "LEVEL7Nesting-2.0.34-Setup.exe",
-  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.34/LEVEL7Nesting-2.0.34-Setup.exe",
-  "sha256": "bc3df196024578ed0c95600e74a45396ceabc63e4199ab93ec3cc9cc69b2e3f1",
-  "size": 56616210
+  "name": "LEVEL7Nesting-2.0.36-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.36/LEVEL7Nesting-2.0.36-Setup.exe",
+  "sha256": "80ec75fc18c79c3ed3aa54c8789c8d6563ffe3071c9823f1ecc71ba15b2cfa85",
+  "size": 60151396
  },
  "approval": {
-  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.34\",\"sha256\":\"bc3df196024578ed0c95600e74a45396ceabc63e4199ab93ec3cc9cc69b2e3f1\",\"size\":56616210,\"approved\":\"2026-11-28T21:48:15.198Z\"}",
-  "sig": "YuSqUnpSPd2+ShM9HR5it7IoP/8sapMTZNIND6aLqmSPh0jFHuOHrFwzbPymVoMrMUoHIopfXYMSwHAmMWkiDQ=="
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.36\",\"sha256\":\"80ec75fc18c79c3ed3aa54c8789c8d6563ffe3071c9823f1ecc71ba15b2cfa85\",\"size\":60151396,\"approved\":\"2026-11-29T05:43:56.557Z\"}",
+  "sig": "79U0sd22dLKJ7qUCWmDzCWh5v0KfcZ6Kz0J1EJ4+JWDupLEbVlANTNWE4khfVor1zTI3rgHmHCv5THosVWyxCw=="
  }
 }
