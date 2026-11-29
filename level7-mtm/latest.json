@@ -1,17 +1,17 @@
 {
  "product": "LEVEL7 MTM",
  "app": "mtm",
- "version": "2.0.67",
+ "version": "2.0.68",
  "notes": "LEVEL7 MTM: the owner's approved logo as the program icon (clear at desktop size) [skip ci]\r\n\r\n\r\n",
- "approved": "2026-11-28T22:10:13.802Z",
+ "approved": "2026-11-29T05:43:50.191Z",
  "setup": {
-  "name": "LEVEL7MTM-2.0.67-Setup.exe",
-  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/mtm-v2.0.67/LEVEL7MTM-2.0.67-Setup.exe",
-  "sha256": "8c09ad11c98521b688df31fbfe042f7e6d87b2b416f47d9cd2af9f30d9c777e3",
-  "size": 63414374
+  "name": "LEVEL7MTM-2.0.68-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/mtm-v2.0.68/LEVEL7MTM-2.0.68-Setup.exe",
+  "sha256": "bb0ca32548d367e74dac042e451aa2d90ab76b13bfae47a26fa7af6bfab53ffe",
+  "size": 63419847
  },
  "approval": {
-  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"mtm\",\"version\":\"2.0.67\",\"sha256\":\"8c09ad11c98521b688df31fbfe042f7e6d87b2b416f47d9cd2af9f30d9c777e3\",\"size\":63414374,\"approved\":\"2026-11-28T22:10:13.802Z\"}",
-  "sig": "kXbk8I7Q3CthoSO1J6V9o+0zUpjTztjKtsVGAAI25THwsj3+0M1YKJRM11nrTfrInvR4sh3eA7Q5an5Fze2eBA=="
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"mtm\",\"version\":\"2.0.68\",\"sha256\":\"bb0ca32548d367e74dac042e451aa2d90ab76b13bfae47a26fa7af6bfab53ffe\",\"size\":63419847,\"approved\":\"2026-11-29T05:43:50.191Z\"}",
+  "sig": "PUe5St5qQQlGydlntB2OP07KnLY/9PNHaYan1vwJn2TKYfJlIqvCAFHtJDJLEB8/PQvpT8Y8MGGp9zbWGgeMBQ=="
  }
 }
