@@ -1,17 +1,17 @@
 {
  "product": "LEVEL7 MTM",
  "app": "mtm",
- "version": "2.0.68",
- "notes": "LEVEL7 MTM: the owner's approved logo as the program icon (clear at desktop size) [skip ci]\r\n\r\n\r\n",
- "approved": "2026-11-29T05:43:50.191Z",
+ "version": "2.0.70",
+ "notes": "Installer: the program's icon installed under a name of its own version, the shortcuts pointed at it — Windows keeps old icon pictures by path, even after a restart (the owner: the desktop icons stayed the old ones) [skip ci]\r\n\r\n\r\n",
+ "approved": "2026-11-29T07:13:47.404Z",
  "setup": {
-  "name": "LEVEL7MTM-2.0.68-Setup.exe",
-  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/mtm-v2.0.68/LEVEL7MTM-2.0.68-Setup.exe",
-  "sha256": "bb0ca32548d367e74dac042e451aa2d90ab76b13bfae47a26fa7af6bfab53ffe",
-  "size": 63419847
+  "name": "LEVEL7MTM-2.0.70-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/mtm-v2.0.70/LEVEL7MTM-2.0.70-Setup.exe",
+  "sha256": "ef267820dcd5e4365d5643cc2be6d65a3695b8946ef14b1045505b3e51861937",
+  "size": 63578312
  },
  "approval": {
-  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"mtm\",\"version\":\"2.0.68\",\"sha256\":\"bb0ca32548d367e74dac042e451aa2d90ab76b13bfae47a26fa7af6bfab53ffe\",\"size\":63419847,\"approved\":\"2026-11-29T05:43:50.191Z\"}",
-  "sig": "PUe5St5qQQlGydlntB2OP07KnLY/9PNHaYan1vwJn2TKYfJlIqvCAFHtJDJLEB8/PQvpT8Y8MGGp9zbWGgeMBQ=="
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"mtm\",\"version\":\"2.0.70\",\"sha256\":\"ef267820dcd5e4365d5643cc2be6d65a3695b8946ef14b1045505b3e51861937\",\"size\":63578312,\"approved\":\"2026-11-29T07:13:47.404Z\"}",
+  "sig": "DAtsCLlROh9rKxPrdxgWu7rThYeVjSXwcu0zQD8ibxG7tIuaaii+wwt6NCBQ+sNtk/Z5T9k69j+4bR1EuF8JAA=="
  }
 }
