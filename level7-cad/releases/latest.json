@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.335",
- "notes": "الشعار المعتمد أيقونةً للبرنامج (LEVEL7 CAD، واضح بحجم سطح المكتب)",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.335/app",
+ "version": "0.9.336",
+ "notes": "صفحة البداية: الشعار المتحرك، ثم «تصميم جديد» أو «فتح ملف» أو «متابعة» التصميم السابق",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.336/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "411276fd276295c24d398c39eaf954c2cd96729d8eb586de924697fcebbbe63a",
-   "size": 218154
+   "sha256": "91c11d07f5c7bbfed6c87de2208f1e2ea48c17ced16b7c6f352bb8cbd53f406b",
+   "size": 218479
   },
   {
    "path": "assets/icon.ico",
@@ -160,14 +160,19 @@
    "size": 71774
   },
   {
-   "path": "assets/l7design/assets/index-C7NNMKXq.js",
-   "sha256": "524b5a938623fad4caa4269bdf7a69aea8f9443cca81556a58c8ad59e0dc0660",
-   "size": 1064741
+   "path": "assets/l7design/assets/index-C5V6kMg6.js",
+   "sha256": "6a24ca8a11065d694c2db5ac51838004ceab499657d76139027f5e9453e16007",
+   "size": 1063358
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "8d5c99a68ec24fd9f3f85dfd30b513159fcbf09c910023170b5b9e838fe099a1",
+   "sha256": "3f425f147e6230f64c5d628552c467f6ecec712ef6fdc7dae0c5f39b53e24a7b",
    "size": 4097
+  },
+  {
+   "path": "assets/level7-cad-logo.webp",
+   "sha256": "6ae8b4976d579ac6dd2bd6fd794e481e72dc1c63615c1932986e5935d099e965",
+   "size": 2760452
   },
   {
    "path": "desktop/cli/level7.cjs",
@@ -256,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "07227a83289022837aceba836966d33171da7c8f34092d3fca306a19cdcdc9d2",
+   "sha256": "a2ad73395848440756b259659620201f927225d457f27887ec49dbaca3c94f80",
    "size": 301
   },
   {
@@ -501,8 +506,8 @@
   },
   {
    "path": "src/l7-design-mode.js",
-   "sha256": "fee528447d3f4d17b514367771bd970eb13ff3bd7aa48fdd2503657a53b9fb21",
-   "size": 81754
+   "sha256": "3474b45083c931d497939aa2becc450bfe4d6c6beea31b2da5f0eacd1447c771",
+   "size": 85507
   },
   {
    "path": "src/l7-icons.js",
@@ -531,8 +536,8 @@
   },
   {
    "path": "src/l7-splash.css",
-   "sha256": "08f2b4b38dc81c2d328c72631f41d2674b24aded4bb9a6820dcc4d949aad6ad0",
-   "size": 1059
+   "sha256": "c6db670d877d76727c64d3307a4d754f1376237a26f0f37729f27928c81fd540",
+   "size": 2405
   },
   {
    "path": "src/line-transform-ui.js",
