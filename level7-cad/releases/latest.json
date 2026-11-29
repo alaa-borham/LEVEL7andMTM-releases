@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.336",
- "notes": "صفحة البداية: الشعار المتحرك، ثم «تصميم جديد» أو «فتح ملف» أو «متابعة» التصميم السابق",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.336/app",
+ "version": "0.9.337",
+ "notes": "الأيقونات الخارجية تتبع التحديث دون إعادة تشغيل (برنامج كامل)؛ يشمل صفحة البداية",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.337/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "91c11d07f5c7bbfed6c87de2208f1e2ea48c17ced16b7c6f352bb8cbd53f406b",
-   "size": 218479
+   "sha256": "d6f22f201c621fe0aa224fe6b359bc205945c00579715e5c07ca2307c9162189",
+   "size": 218935
   },
   {
    "path": "assets/icon.ico",
@@ -186,8 +186,8 @@
   },
   {
    "path": "desktop/main.cjs",
-   "sha256": "7280c624109453e859f91f6fabc5465a05603393e08567a677a5c403a36ae054",
-   "size": 134549
+   "sha256": "03cbfa8929e9f97a780b67899de7cdde11e07affd2a90ff1494ad0f1037b2cdc",
+   "size": 140788
   },
   {
    "path": "desktop/native-save-targets.cjs",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "a2ad73395848440756b259659620201f927225d457f27887ec49dbaca3c94f80",
+   "sha256": "38c3d3b125e594b7582bfc5641a27a7261799019b26a70374d11d4685e098f8b",
    "size": 301
   },
   {
