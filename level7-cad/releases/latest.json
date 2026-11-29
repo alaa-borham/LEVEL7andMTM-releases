@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.337",
- "notes": "الأيقونات الخارجية تتبع التحديث دون إعادة تشغيل (برنامج كامل)؛ يشمل صفحة البداية",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.337/app",
+ "version": "0.9.338",
+ "notes": "أيقونة برنامج الرسم الجديدة (LEVEL7 CAD)",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.338/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,18 +16,18 @@
   },
   {
    "path": "README.md",
-   "sha256": "d6f22f201c621fe0aa224fe6b359bc205945c00579715e5c07ca2307c9162189",
-   "size": 218935
+   "sha256": "606d6089b2717942e68913f9214dd985e8a7be5aa0a394f045adad1a6315066f",
+   "size": 219124
   },
   {
    "path": "assets/icon.ico",
-   "sha256": "5d86025520f2e955d8c1bbe260367e84d91241219cffdbefc05bdca1b7312c2b",
-   "size": 156924
+   "sha256": "54b323e88d6ac813b02440de825e3d3c109bf586de0bcb389a8cceca61a51995",
+   "size": 200740
   },
   {
    "path": "assets/icon.png",
-   "sha256": "35f82a99e6b4e85ffa8f7f72918123a726f4be917429363f6b7f3c21c5c1d380",
-   "size": 104364
+   "sha256": "6836ad793345f3ebde81bde512ad7000941888c5cc48dc0a15fa17fa562eacb8",
+   "size": 99637
   },
   {
    "path": "assets/icon.svg",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "38c3d3b125e594b7582bfc5641a27a7261799019b26a70374d11d4685e098f8b",
+   "sha256": "36b102f4a0ef4c11b0e8e3ce6575bfb5eeb075b7079b14de3d5d417c2d568f05",
    "size": 301
   },
   {
