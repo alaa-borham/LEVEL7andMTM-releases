@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.338",
- "notes": "أيقونة برنامج الرسم الجديدة (LEVEL7 CAD)",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.338/app",
+ "version": "0.9.339",
+ "notes": "صفحة البداية بلغة واحدة: «فتح ملف…» و«متابعة» بالإنجليزية عندما يكون ويندوز بالإنجليزية، واسم التصميم يظهر كما كُتب",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.339/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "606d6089b2717942e68913f9214dd985e8a7be5aa0a394f045adad1a6315066f",
-   "size": 219124
+   "sha256": "7478ae94ef6f8f2a67d341a9b8c3a87c0a470835e5ec99361144729305186185",
+   "size": 219643
   },
   {
    "path": "assets/icon.ico",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "36b102f4a0ef4c11b0e8e3ce6575bfb5eeb075b7079b14de3d5d417c2d568f05",
+   "sha256": "dfea1f75f6ad8b8f3aa8d7158025025bc361f9dc8a1ad0ff5c2f0a12099cecc6",
    "size": 301
   },
   {
@@ -506,8 +506,8 @@
   },
   {
    "path": "src/l7-design-mode.js",
-   "sha256": "3474b45083c931d497939aa2becc450bfe4d6c6beea31b2da5f0eacd1447c771",
-   "size": 85507
+   "sha256": "ef5a8a4380ae92ae686e4e9e0b423b204e84055fc99e9e44ad8b5608bdb833b8",
+   "size": 85823
   },
   {
    "path": "src/l7-icons.js",
@@ -516,8 +516,8 @@
   },
   {
    "path": "src/l7-lang-dict.js",
-   "sha256": "c84939fa38e893adf3353d82272bdc52d82dcbc986df5d41b7db569ce644c755",
-   "size": 226741
+   "sha256": "2904325aee37e86f1c54cb718edc8dcaed2d270d948f4d56e4979a998beb3ee0",
+   "size": 226344
   },
   {
    "path": "src/l7-lang.js",
