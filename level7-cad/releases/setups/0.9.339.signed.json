@@ -1,0 +1,4 @@
+{
+ "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"cad-setup\",\"version\":\"0.9.339\",\"url\":\"https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/v0.9.339/LEVEL7-and-MTM-0.9.339-Setup.exe\",\"sha256\":\"b4e2b350099d70944e672cb3859923188dd4ccd12ed375c3b9a682a19c7770fc\",\"size\":119697695,\"approved\":\"2026-11-30T06:01:12.048Z\"}",
+ "sig": "sdwTvEEQNb2gvgn1s7VYt6JEGzl5eshH330Tru4o7ENhraoRvlBRkiWpEYghgqgj2HrPAlvI7SihBNEjMsTHBA=="
+}
