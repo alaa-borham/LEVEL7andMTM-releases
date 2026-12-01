@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.40",
+ "notes": "Place in the marker: a kind of piece at the start or at the end of the marker — chosen in the pieces table («Place in the marker»: free / start / end, every size and copy), kept by the nesting, remembered for the piece's name on the computer (LEVEL7 MTM's markers follow by themselves) and written into the marker file [skip ci]\r\n\r\nThe owner, with a marker on screen: «اذا اردت ان يكون قطع معينه في اخر الماركر او في اوله» — by the kind of piece.\r\n\r\n- The marker is nested as always, then the start / end pieces are put in their place: an end piece reaches past the beginning of the last long piece, a start piece begins before the first long piece ends.\r\n- Pinned pieces keep their spot. With a length limit the marker holds the same pieces as without places, and the pieces are moved only where there is room. With pattern matching only «end» works. A piece that finds no room stays where it is, with a warning; the marker stays valid.\r\n- The price is length: small pieces cost almost nothing; long ones (waistbands) in a short marker up to 16 %, beside pinned pieces up to 23 % in the cases tried.\r\n- Command line: --place NAME=start|end|free; without it the remembered names apply.\r\n- Not tried on Windows.\r\n\r\n\r\n",
+ "approved": "2026-12-01T17:24:26.078Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.40-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.40/LEVEL7Nesting-2.0.40-Setup.exe",
+  "sha256": "d7e915ef2e12e356a7ccfa9f986452f7eaf944f2920ed39bd14a683a004b73a3",
+  "size": 59878992
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.40\",\"sha256\":\"d7e915ef2e12e356a7ccfa9f986452f7eaf944f2920ed39bd14a683a004b73a3\",\"size\":59878992,\"approved\":\"2026-12-01T17:24:26.078Z\"}",
+  "sig": "BklBhA2rYhlp4pwgUYpj7jhhjhZmO5fTQy4E6TiXnqOwNawETswChTkckahKrsAiw1I2iJbwZBEKC4eiKekpAA=="
+ }
+}
