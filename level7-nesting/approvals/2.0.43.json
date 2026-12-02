@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.43",
+ "notes": "Nesting nearer GRAFIS: sparrow starts from the program's own layout - it dropped it without a word and began from nothing - and runs in its newest version [skip ci]\r\n\r\nOn the owner's GRAFIS marker (92 pieces; GRAFIS: 11569 mm in 1 minute of its automatic nesting), 3 threads:\r\n- 1 minute: 11803 mm before (+2.0 %), now 11602 - 11787 mm over 6 tries (mean +0.9 %, best +0.3 %).\r\n- 2 minutes: mean +0.56 % (best +0.26 %); 3 minutes: mean +0.55 % (best +0.23 %).\r\n- Given GRAFIS's own marker as its start, sparrow makes it 11505 mm in 10 s (0.55 % shorter than GRAFIS):\r\n  shorter markers exist; reaching them from the program's own start is the next step.\r\nsparrow 6186a79 (jagua-rs 2.0.0): a long thin piece (a belt loop) no longer makes sparrow fail without a word\r\n(the program then kept its own, simpler layout); no stall in long searches.\r\nTried without a gain and left out: other splits of sparrow's time, handing over to compression early, faster\r\nseparators, one sparrow per core.\r\nOn Windows at the build: sparrow must take the start it is given and answer with a layout the program reads.\r\n2.0.42's changes (GRAFIS's PLT read with its sizes, garments and bundles; the piece strip as a table; a letter\r\nand a colour for every bundle) are in this version too.\r\n\r\n\r\n",
+ "approved": "2026-12-02T07:15:53.677Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.43-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.43/LEVEL7Nesting-2.0.43-Setup.exe",
+  "sha256": "466164474cc6360a7d5c101069b1da2d676468d7f5f23527f6f54c1ce5a714a7",
+  "size": 60000362
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.43\",\"sha256\":\"466164474cc6360a7d5c101069b1da2d676468d7f5f23527f6f54c1ce5a714a7\",\"size\":60000362,\"approved\":\"2026-12-02T07:15:53.677Z\"}",
+  "sig": "2/74kUlrB4kShUewAntvc/6jiCIRsZ+tH3AeJAdkM7XXnHTSlM57ulNUXSVXXZDUGCq/xzK2ZOloPUMeS/W2AA=="
+ }
+}
