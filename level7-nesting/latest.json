@@ -1,17 +1,17 @@
 {
  "product": "LEVEL7 Nesting",
  "app": "nesting",
- "version": "2.0.42",
- "notes": "GRAFIS's plotted markers open with their sizes, garments and bundles; the piece strip is a table like GRAFIS's and every bundle has its own letter and colour [skip ci]\r\n\r\nThe owner's six remarks on his GRAFIS marker (92 pieces, M-60 / L-58 / 2XL60 x 2) opened from GRAFIS's PLT:\r\n1. The sizes show on the pieces: they are read from the texts GRAFIS plots (its own font, up to 45 mm high,\r\n   slanted along the grain line, narrowed, closed «0» / «8»). A mark beside the size (a drill hole, a zig-zag,\r\n   a dart) is no size even in every piece; sizes of one character (S / M / L, 5 - 8, 0 / 2 / 4) are read; a\r\n   text that also reads upside down (66 / 99) takes the direction of its piece's other copies.\r\n3. The pieces «still to place» at the top that were not real are gone: a part exists only in the sizes it is\r\n   drawn in.\r\n4. The piece strip is a table like GRAFIS's: a row of outlines, a row per size with its bundles, placed / total,\r\n   and under every outline the copies still to place.\r\n5. Every bundle has its own letter and colour across the marker: M-60/A, L-58/B, 2XL60/C, 2XL60/D.\r\n6. U/B: the garments are found from the drawing (4, not 3): 2.892 m as in GRAFIS (L 11569.0 mm, E 90.61 %).\r\n2. Marker length: GRAFIS's marker stays shorter than our nesting of the same pieces (+2.0 % in 60 s, +1.0 -\r\n   1.4 % in 3 minutes, +0.9 % in 8 minutes). Not changed in this version.\r\nA piece whose size cannot be told is not given another size: it shows as size «PLT» with a note.\r\nOn Windows the PLT reading and the strip's tests run at the build (the strip drawn without a screen); the\r\nstrip on a real Windows screen is not tried yet.\r\n\r\n\r\n",
- "approved": "2026-12-02T04:43:10.888Z",
+ "version": "2.0.43",
+ "notes": "Nesting nearer GRAFIS: sparrow starts from the program's own layout - it dropped it without a word and began from nothing - and runs in its newest version [skip ci]\r\n\r\nOn the owner's GRAFIS marker (92 pieces; GRAFIS: 11569 mm in 1 minute of its automatic nesting), 3 threads:\r\n- 1 minute: 11803 mm before (+2.0 %), now 11602 - 11787 mm over 6 tries (mean +0.9 %, best +0.3 %).\r\n- 2 minutes: mean +0.56 % (best +0.26 %); 3 minutes: mean +0.55 % (best +0.23 %).\r\n- Given GRAFIS's own marker as its start, sparrow makes it 11505 mm in 10 s (0.55 % shorter than GRAFIS):\r\n  shorter markers exist; reaching them from the program's own start is the next step.\r\nsparrow 6186a79 (jagua-rs 2.0.0): a long thin piece (a belt loop) no longer makes sparrow fail without a word\r\n(the program then kept its own, simpler layout); no stall in long searches.\r\nTried without a gain and left out: other splits of sparrow's time, handing over to compression early, faster\r\nseparators, one sparrow per core.\r\nOn Windows at the build: sparrow must take the start it is given and answer with a layout the program reads.\r\n2.0.42's changes (GRAFIS's PLT read with its sizes, garments and bundles; the piece strip as a table; a letter\r\nand a colour for every bundle) are in this version too.\r\n\r\n\r\n",
+ "approved": "2026-12-02T07:15:53.677Z",
  "setup": {
-  "name": "LEVEL7Nesting-2.0.42-Setup.exe",
-  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.42/LEVEL7Nesting-2.0.42-Setup.exe",
-  "sha256": "a387a1370487fc858e06ca8c3adeb443d638ffd33fde2efe5abf038c8dbb9c6a",
-  "size": 59996431
+  "name": "LEVEL7Nesting-2.0.43-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.43/LEVEL7Nesting-2.0.43-Setup.exe",
+  "sha256": "466164474cc6360a7d5c101069b1da2d676468d7f5f23527f6f54c1ce5a714a7",
+  "size": 60000362
  },
  "approval": {
-  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.42\",\"sha256\":\"a387a1370487fc858e06ca8c3adeb443d638ffd33fde2efe5abf038c8dbb9c6a\",\"size\":59996431,\"approved\":\"2026-12-02T04:43:10.888Z\"}",
-  "sig": "so2ACgGp3qDdUz9K1dMyIr1LByz8fJzVdO156gfuKeZdpGnXtpU6y5xi9c1nypCEIOuSb9r3/L1RmZZro+XkAg=="
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.43\",\"sha256\":\"466164474cc6360a7d5c101069b1da2d676468d7f5f23527f6f54c1ce5a714a7\",\"size\":60000362,\"approved\":\"2026-12-02T07:15:53.677Z\"}",
+  "sig": "2/74kUlrB4kShUewAntvc/6jiCIRsZ+tH3AeJAdkM7XXnHTSlM57ulNUXSVXXZDUGCq/xzK2ZOloPUMeS/W2AA=="
  }
 }
