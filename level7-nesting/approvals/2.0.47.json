@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.47",
+ "notes": "The owner's remarks on 2.0.46 with 19 GRAFIS markers: SCB sizes under each other; mirrored pieces from a PLT; GRAFIS's own layout without overlaps; «shorten this marker» on PLT files [skip ci]\r\n\r\n1. GRAFIS SCB of several groups of sizes: the strip shows one column per piece with every size under it, as for a\r\n   PLT (24 or 36 columns before, 12 now).\r\n2. GRAFIS SCB: a mirrored piece lying along the marker was read turned 180° in its place (4 pieces of each of the\r\n   owner's markers overlapped their neighbours), and written so when saved as SCB. Now read and written as GRAFIS\r\n   does. GRAFIS's own marker in an ALB file saved by an earlier version is corrected when the file is opened.\r\n3. GRAFIS PLT: mirrored pieces are told as in the SCB - symmetric pieces too, from the point where GRAFIS begins\r\n   drawing each piece: 9 mirrored pieces a garment, it was 3. Where that point tells nothing for a piece, the file\r\n   is read as before (no garment lost, no piece split).\r\n4. GRAFIS PLT: a piece laid a little past the fabric's edge or into its neighbour (at most 0.3 mm) is moved onto\r\n   the fabric, so «shorten this marker» takes the plot. The reading says how many pieces were moved, and names the\r\n   pieces laid with an outline more than 0.2 mm from their own drawing (the outline of another size of the piece -\r\n   check them; it was so before too).\r\nChecked on the owner's 19 GRAFIS markers, the SCB and the PLT of each (never stored): every SCB layout valid, 12\r\ncolumns, every PLT valid, 36 mirrored pieces in each as in the SCB. Two independent reviews; every defect they found\r\nis fixed, each with a test. On Windows: the build's tests run there, the new ones too; nothing was tried on a\r\nWindows screen.\r\n2.0.45's and 2.0.46's changes are in this version too.\r\n\r\n\r\n",
+ "approved": "2026-12-02T23:13:10.697Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.47-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.47/LEVEL7Nesting-2.0.47-Setup.exe",
+  "sha256": "da8cc451d5b43bd7a1b19fe8daaa5757b27a1aa9abd974aba238e75a64a0fa7c",
+  "size": 60068560
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.47\",\"sha256\":\"da8cc451d5b43bd7a1b19fe8daaa5757b27a1aa9abd974aba238e75a64a0fa7c\",\"size\":60068560,\"approved\":\"2026-12-02T23:13:10.697Z\"}",
+  "sig": "38YzoNYSWSuWHUn9eNjNJOWVx9w57jXB9MJG258RJmXOuKRJOHY2oyM+0bh271g1I20KB6UiphkjhE5WTtclAg=="
+ }
+}
