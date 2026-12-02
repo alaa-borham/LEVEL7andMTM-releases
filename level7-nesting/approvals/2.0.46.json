@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.46",
+ "notes": "The owner's remark on 2.0.44: the end pieces stood all one way and the marker grew; the tail is shown in the marker while it is nested and is tried like the rest of it [skip ci]\r\n\r\n1. «End of the marker» with sparrow (many or long end pieces): sparrow nests them as one block of the same marker,\r\n   at its end, turned 0° or 180° wherever that is shorter. The window shows them in the marker from the start of the\r\n   nesting to its end. Then sparrow presses the whole marker together, every piece kept strictly in its place.\r\n   The same for «start of the marker» at its start.\r\n   The owner's marker (92 pieces, 28 copies at the end, 1 minute): 11.83 - 11.85 m; before 12.15 - 12.37 m\r\n   (12.28 m on the owner's screen). Without places about 11.68 m.\r\n2. Where LEVEL7's own engine places these pieces (pinned pieces, a length limit, pattern matching, few small\r\n   pieces): each end piece now tries 0° and 180° (before: every one the same way), and its cut line passes the\r\n   line exactly in every turn.\r\n3. Two independent reviews of this change: every defect they found is fixed, each with a test.\r\nOn Windows: the build's tests run there, the new ones too; nothing was tried on a Windows screen. The owner's file\r\nwas checked here only (never stored).\r\n2.0.45's changes (one material per marker, GRAFIS size groups) are in this version too.\r\n\r\n\r\n",
+ "approved": "2026-12-02T15:32:44.100Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.46-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.46/LEVEL7Nesting-2.0.46-Setup.exe",
+  "sha256": "b989609e2c018d9b95a04545aab31c4b9d346afe0ede7367565bddce8a63bb36",
+  "size": 60041741
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.46\",\"sha256\":\"b989609e2c018d9b95a04545aab31c4b9d346afe0ede7367565bddce8a63bb36\",\"size\":60041741,\"approved\":\"2026-12-02T15:32:44.100Z\"}",
+  "sig": "M7T5RMsTnB1sDBjQaonHqKukuJARL1Z6Gv6YgrN1o3L7wF3NA9Tfi9QJ1q1RWn+30tXNFcJKeAItbJw8mynWAQ=="
+ }
+}
