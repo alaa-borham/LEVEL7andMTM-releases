@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.45",
+ "notes": "The owner's remarks after 2.0.43: a marker is of one material - a piece given another one leaves it; a GRAFIS SCB of several groups of sizes shows no pieces still to place [skip ci]\r\n\r\n1. One material: the marker keeps the material it was made of. A piece given another material leaves the marker\r\n   at once (\"none\" counts as a material too); given the marker's material back, it returns to its very place;\r\n   Ctrl+Z brings the material and the pieces back. A marker nested from several materials keeps its pieces.\r\n2. GRAFIS SCB with several groups of sizes (the owner's GL-M01: S/M, L/XL, 2XL, 3XL, 4XL, each with its own copy\r\n   of every part, 690 parts): each size takes its own group's parts. The strip shows 92/92 (it showed 92/115, and\r\n   92/236 after nesting again); nested again, 92 placed and none missing.\r\n   - 2XL60 x 2 is read as two bundles (C and D) as in GRAFIS - they were read as one.\r\n   - A part GRAFIS left without a material but cut in the «O» marker is of «O».\r\n   - The file opens without the compatibility warning (parts marked «->» are read).\r\n   - Saving as SCB writes the bundles the way GRAFIS does.\r\nOn Windows: the build's tests run there; the owner's files were checked here only (never stored).\r\n2.0.44's changes (Shorten this marker) are in this version too.\r\n\r\n\r\n",
+ "approved": "2026-12-02T09:58:01.930Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.45-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.45/LEVEL7Nesting-2.0.45-Setup.exe",
+  "sha256": "390e8ccab6be1eeb604c266fc598ccb16cbbbe0f617233ea4f90775b68a5343f",
+  "size": 60026244
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.45\",\"sha256\":\"390e8ccab6be1eeb604c266fc598ccb16cbbbe0f617233ea4f90775b68a5343f\",\"size\":60026244,\"approved\":\"2026-12-02T09:58:01.930Z\"}",
+  "sig": "W+9xp92XfSFBgH2zzYJBlUCi2VIfMJPVqAoCvr6r8up8W9OoPM34G/oh28/xuIdO3NYfEopXdIVlsG752uiHDg=="
+ }
+}
