@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 Nesting",
+ "app": "nesting",
+ "version": "2.0.51",
+ "notes": "Opening a file: no white window - the file is read while the windows answer, a new window is shown once it holds its file [skip ci]\r\n\r\n1. The owner: «why does a white window stay for more than 5 s when I open a new marker?». A file opened while a\r\n   window already held one went to a new session window that was shown at once and stayed unpainted (white) while\r\n   the file was read and the window filled, on the same thread: 6.0 - 6.1 s for a GRAFIS marker file of 28 MB (2.5 s\r\n   of that the reading itself); the same in 2.0.48.\r\n   Now the file is read on a thread of its own while the windows keep answering. A reading longer than 0.15 s shows\r\n   a moving bar «Opening <file>…» over the window in use; it cannot be closed and holds the whole program until the\r\n   file is open. A new session window stays hidden until it holds its file and is first drawn with its marker fitted\r\n   to it; it is closed again if the file cannot be read (what went wrong is said, as before).\r\n   The same file in a new window: 3.7 s instead of 6.0 - 6.1 s, no white window (measured on Linux).\r\n2. What comes while a file is read waits for it, in the order it came: files sent by another start of LEVEL7, the\r\n   licence's check, the update's question and restart, the answer to a check for updates asked by hand, the message\r\n   of a nesting that failed in another window, the end of a list of orders.\r\n3. A double-click on a file while LEVEL7 runs: the file is opened after the local socket's signal, not in it - the\r\n   program could fall there (in 2.0.50 too, with a file that could not be read, once its message was answered).\r\n4. Faster filling: while a large table of pieces is built, the other windows' event filters rest; the material lists\r\n   ask for the material codes once.\r\nOn Windows the opening's tests pass on GitHub's windows-2022 (offscreen after the build step's other test files,\r\nand on Windows' own window system); not tried on the owner's computer or with the owner's file there.\r\nBefore this build, the Windows steps of the build up to the frozen program's smoke test ran on the candidate branch\r\n(a separate workflow, removed again).\r\n\r\n\r\n",
+ "approved": "2026-12-06T10:55:05.328Z",
+ "setup": {
+  "name": "LEVEL7Nesting-2.0.51-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/nesting-v2.0.51/LEVEL7Nesting-2.0.51-Setup.exe",
+  "sha256": "4efb44438f3c3000b97db8db0b778bb6aac567d2f20a66e9b115a88906506385",
+  "size": 60192115
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"nesting\",\"version\":\"2.0.51\",\"sha256\":\"4efb44438f3c3000b97db8db0b778bb6aac567d2f20a66e9b115a88906506385\",\"size\":60192115,\"approved\":\"2026-12-06T10:55:05.328Z\"}",
+  "sig": "A17940aYIZgrsFeVfUxJHN7hLSctsChrrVEcvvyXvbKqUmdxo65JmeMFJWDs6/APbRgOIKx3AdeCWcmYdztnBA=="
+ }
+}
