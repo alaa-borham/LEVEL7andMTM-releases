@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.340",
- "notes": "أيقونة برنامج الرسم الجديدة (LEVEL7 CAD، حروف عريضة واضحة)",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.340/app",
+ "version": "0.9.341",
+ "notes": "نافذة البارتات على الشاشات الأصغر: خيارات البارت لا تغطي القائمة وشريط أدواتها",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.341/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "128138bc7c1fff795d684cf7756729e7f6bd8d0593e34035c6878ad3d178b913",
-   "size": 219986
+   "sha256": "6f0543786be02a6e986a56b20f474af586295edeb8c9b3652330efc8830e9be0",
+   "size": 220542
   },
   {
    "path": "assets/icon.ico",
@@ -155,18 +155,18 @@
    "size": 4102
   },
   {
-   "path": "assets/l7design/assets/index-C52WllZp.css",
-   "sha256": "24173c80eba2fc2cc48ba27939550e203b4c9a2d943a4d597a3d268c912462c3",
-   "size": 71774
+   "path": "assets/l7design/assets/index-BIvXHXNo.css",
+   "sha256": "335e7e006b3ea5a8db17e19e63ba92b07d443876c3df0915c5eb887dafa86e77",
+   "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-C5V6kMg6.js",
-   "sha256": "6a24ca8a11065d694c2db5ac51838004ceab499657d76139027f5e9453e16007",
-   "size": 1063358
+   "path": "assets/l7design/assets/index-DHqlsnO4.js",
+   "sha256": "b3db0b1ccfbc611ad73b0b097007218d154cb550f2865459737a6f49ed01f20d",
+   "size": 1065056
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "3f425f147e6230f64c5d628552c467f6ecec712ef6fdc7dae0c5f39b53e24a7b",
+   "sha256": "6c2e154e973bdd6ca5d5e58c7980e884a03cea2d9ce8b89f046aa45fc9c50d86",
    "size": 4097
   },
   {
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "316171f56c1bc2a99fa8345d5074f7997a9878899489a96420af40d27ee7fe7a",
+   "sha256": "40b5a57793853840a0467562cc11ff9e90f6ea006ef93f769edb77b3afb66d25",
    "size": 301
   },
   {
