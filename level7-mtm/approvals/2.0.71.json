@@ -1,0 +1,17 @@
+{
+ "product": "LEVEL7 MTM",
+ "app": "mtm",
+ "version": "2.0.71",
+ "notes": "2.0.71 review: parts and X codes follow each pattern file safely [skip ci]\r\n\r\n- Piece options and fixed pieces keep each row's permanent number; a part\r\n  another pattern of the customer still has is kept, not dropped; Cancel\r\n  puts back the numbers of now; a save with no pattern refuses new parts.\r\n- The X list adds the file's XML code beside the saved ones instead of\r\n  replacing them; codes are removed only when no pattern of the customer\r\n  uses them; a code a shipped rule already fills is not written twice.\r\n- The GRAFIS screen says when a chosen file is none of the customer's\r\n  patterns; warnings for unreadable or mismatched pattern files.\r\n- The side keypad types into the part-number cells and gives the decimal\r\n  point in text boxes; other tables keep their navigation keys.\r\n\r\n\r\n",
+ "approved": "2026-12-17T09:24:32.556Z",
+ "setup": {
+  "name": "LEVEL7MTM-2.0.71-Setup.exe",
+  "url": "https://github.com/alaa-borham/LEVEL7andMTM-releases/releases/download/mtm-v2.0.71/LEVEL7MTM-2.0.71-Setup.exe",
+  "sha256": "7d9c7431548b8e739d376af6f89c7a49e8a33ffee31ce35595788e9740db6011",
+  "size": 63631268
+ },
+ "approval": {
+  "payload": "{\"product\":\"LEVEL7 and MTM\",\"kind\":\"setup\",\"app\":\"mtm\",\"version\":\"2.0.71\",\"sha256\":\"7d9c7431548b8e739d376af6f89c7a49e8a33ffee31ce35595788e9740db6011\",\"size\":63631268,\"approved\":\"2026-12-17T09:24:32.556Z\"}",
+  "sig": "tKck2zb5N8YlFD5L572UWDv8uu8sjIMZBhSiEi0HKZKCJGGQd8phaCO67WEpuMTtRv55+Mm3zhuf+s8waq0UCA=="
+ }
+}
