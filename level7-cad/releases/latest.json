@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.341",
- "notes": "نافذة البارتات على الشاشات الأصغر: خيارات البارت لا تغطي القائمة وشريط أدواتها",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.341/app",
+ "version": "0.9.342",
+ "notes": "شريط أدوات عائم مثل GRAFIS (عرض ← الشريط العائم): تضع فيه أدواتك الكثيرة الاستخدام وتحرّكه في أي مكان",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.342/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "6f0543786be02a6e986a56b20f474af586295edeb8c9b3652330efc8830e9be0",
-   "size": 220542
+   "sha256": "0029503ceca1f0031c8ff9d6fcd08966c9d675a3f74a284572791a52b407042c",
+   "size": 221593
   },
   {
    "path": "assets/icon.ico",
@@ -256,12 +256,12 @@
   },
   {
    "path": "native.html",
-   "sha256": "4984074841097b7bd3d9b6bd98b6fd00856a3af11d6a8c6f6ccb0d9acf38e29d",
-   "size": 68871
+   "sha256": "5981df0d076d3ca09d385f70ec76ad7b50fb85c2fbcac6a4a6e8b1e0dd8c8818",
+   "size": 68925
   },
   {
    "path": "package.json",
-   "sha256": "40b5a57793853840a0467562cc11ff9e90f6ea006ef93f769edb77b3afb66d25",
+   "sha256": "6346d58a56564629fff65993c0b04ddb92ad171ee372dde76549f90751f44492",
    "size": 301
   },
   {
@@ -506,8 +506,18 @@
   },
   {
    "path": "src/l7-design-mode.js",
-   "sha256": "ef5a8a4380ae92ae686e4e9e0b423b204e84055fc99e9e44ad8b5608bdb833b8",
-   "size": 85823
+   "sha256": "93db12900c16bd183c81c3d147ae1907559daef88acd98ea3dd3cb21b37d0906",
+   "size": 91761
+  },
+  {
+   "path": "src/l7-float-bar.css",
+   "sha256": "e8ad6abdfcad1a20e3413a59219b4093e95fde444bcce66279850554fcb54911",
+   "size": 9161
+  },
+  {
+   "path": "src/l7-float-bar.js",
+   "sha256": "94ee8a842411270c911912b1703f4986ad711e806f048b7d747b880d4ac4ae48",
+   "size": 27444
   },
   {
    "path": "src/l7-icons.js",
