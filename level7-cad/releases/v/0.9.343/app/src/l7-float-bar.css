@@ -1,0 +1,105 @@
+/* 0.9.342: the floating tool bar (View → Floating tool bar): the owner's tools, moved anywhere over the design.
+   It lives in #l7-design (z-index 30): over the drawing and its windows, under every list that opens (the strip's
+   lists, the bar's lists, the menus). Its place is set by the program (left / top): under the menus and left of the
+   strip of tools, so it never goes under them. */
+.l7q-bar{position:fixed;left:24px;top:120px;z-index:34;display:flex;flex-direction:column;width:max-content;max-width:calc(100vw - 4px);border:1px solid #9eabb5;border-radius:6px;background:#eef2f5;box-shadow:0 4px 14px rgba(0,0,0,.3);direction:ltr;user-select:none}
+.l7q-bar[hidden]{display:none}
+.l7q-head{flex:none;display:flex;align-items:center;gap:2px;min-height:24px;padding:0 3px;border-bottom:1px solid #c3cdd4;border-radius:6px 6px 0 0;background:#f6f7f8}
+.l7q-grip{flex:1;display:flex;align-items:center;gap:6px;min-width:0;align-self:stretch;padding:0 6px;color:#475965;font-size:12px;white-space:nowrap;cursor:grab;touch-action:none}
+.l7q-grip b{min-width:0;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.l7q-grip:focus-visible{outline:2px solid #006b9e;outline-offset:-2px}
+.l7q-bar.l7q-moving .l7q-grip{cursor:grabbing}
+.l7q-head button{display:inline-flex;align-items:center;justify-content:center;width:22px;height:20px;min-height:0;padding:0;border:1px solid transparent;border-radius:3px;background:transparent;color:#38505f;font-size:14px;line-height:1;cursor:pointer}
+.l7q-head button:hover,.l7q-head button[aria-expanded="true"]{border-color:#3b8fc4;background:#e6eff5}
+.l7q-head .l7q-x:hover{border-color:#d64545;background:#d64545;color:#fff}
+.l7q-tools{display:flex;align-items:stretch;gap:2px;min-width:72px;min-height:40px;padding:4px;overflow:auto}
+.l7q-bar.l7q-vert .l7q-tools{flex-direction:column;flex-wrap:nowrap;align-items:center;min-width:0;overflow-x:hidden;overflow-y:auto}
+.l7q-bar.l7q-vert{min-width:74px}
+.l7q-bar.l7q-vert .l7q-head{flex-wrap:wrap;justify-content:center;padding:2px}
+.l7q-bar.l7q-vert .l7q-grip{flex:1 1 100%;justify-content:center;min-height:18px}
+.l7q-bar.l7q-vert .l7q-grip b{display:none}
+/* its buttons: the look of the command bar's (ui-design-0118.css: 0.9.146 a little tighter at the normal size) */
+.l7q-bar .palette-command{width:auto;min-width:36px;padding:2px 3px}
+.l7q-bar .palette-command[hidden]{display:none}
+.l7q-bar .palette-command svg{color:#176a91}
+.l7q-bar .palette-letter{font-size:17px;line-height:22px}
+.l7q-bar .l7q-letter{font-size:12px;line-height:22px}
+.l7q-bar [data-l7q-command="save"] svg{color:#3c854a;stroke:#3c854a}
+.l7q-bar [data-l7q-command="tab-x"] .palette-letter,.l7q-bar [data-l7q-command="tab-z"] .palette-letter{color:#3e7447}
+.l7q-flip svg{transform:scaleX(-1)}
+.l7q-bar .palette-command[aria-pressed="true"]{background:#d7e9f4;box-shadow:inset 0 -2px #1b7fc0}
+.l7q-bar .l7q-tool svg:not(.l7i),.l7q-pick .l7q-tool svg:not(.l7i){fill:none;stroke:#3a4b5a;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+/* the tile of the strip's tools (0.9.302, the owner's choice: very light grey) */
+.l7q-bar .l7q-tool svg.l7i{width:24px;height:24px;padding:2px;border:1px solid #c3ced8;border-radius:6px;box-sizing:content-box;background-color:#f1f4f7}
+body.l7-ui-l .l7q-bar .palette-command{min-width:48px;height:48px;padding:3px 6px}
+body.l7-ui-l .l7q-bar .palette-command svg{width:25px;height:25px}
+body.l7-ui-l .l7q-bar .palette-command small{font-size:11px;font-weight:600}
+body.l7-ui-l .l7q-bar .palette-letter{font-size:22px;line-height:27px}
+body.l7-ui-l .l7q-bar .l7q-letter{font-size:14px}
+body.l7-ui-l .l7q-bar .l7q-tool svg.l7i{width:30px;height:30px}
+body.l7-ui-xl .l7q-bar .palette-command{min-width:58px;height:58px;padding:4px 7px}
+body.l7-ui-xl .l7q-bar .palette-command svg{width:31px;height:31px}
+body.l7-ui-xl .l7q-bar .palette-command small{font-size:13px;font-weight:600}
+body.l7-ui-xl .l7q-bar .palette-letter{font-size:26px;line-height:32px}
+body.l7-ui-xl .l7q-bar .l7q-letter{font-size:16px}
+body.l7-ui-xl .l7q-bar .l7q-tool svg.l7i{width:36px;height:36px}
+/* the copy of a list's item: its file format (AAMA, PLT…) or its key (F7…) as a word */
+.l7q-bar .l7q-word{font-size:13px;line-height:22px;letter-spacing:-.2px;white-space:nowrap}
+body.l7-ui-l .l7q-bar .l7q-word{font-size:16px;line-height:27px}
+body.l7-ui-xl .l7q-bar .l7q-word{font-size:19px;line-height:32px}
+.l7q-pick-icon .l7q-word{font-size:9.5px;letter-spacing:-.3px;white-space:nowrap}
+.l7q-pick-icon .l7q-word.l7q-long{font-size:7.5px;letter-spacing:-.4px}
+body.ui-dark .l7q-bar{border-color:#2b333d;background:#161b22;box-shadow:0 8px 24px rgba(0,0,0,.6)}
+body.ui-dark .l7q-head{border-color:#2b333d;background:#1d242d}
+body.ui-dark .l7q-grip{color:#aab6c4}
+body.ui-dark .l7q-head button{color:#d9e2ea}
+body.ui-dark .l7q-head button:hover,body.ui-dark .l7q-head button[aria-expanded="true"]{border-color:#3d9bff;background:#232b35}
+body.ui-dark .l7q-head .l7q-x:hover{border-color:#d64545;background:#d64545;color:#fff}
+body.ui-dark .l7q-bar .palette-command svg{color:#7cc4ef;stroke:#7cc4ef}
+body.ui-dark .l7q-bar .palette-command small{color:#aab6c4}
+body.ui-dark .l7q-bar [data-l7q-command="save"] svg{stroke:#5ccf73;color:#5ccf73}
+body.ui-dark .l7q-bar [data-l7q-command="tab-x"] .palette-letter,body.ui-dark .l7q-bar [data-l7q-command="tab-z"] .palette-letter{color:#6fd39a}
+body.ui-dark .l7q-bar .palette-command[aria-pressed="true"]{background:#1f3d5c;box-shadow:inset 0 -2px #3d9bff}
+body.ui-dark .l7q-bar .l7q-tool svg:not(.l7i){stroke:#d9e2ea}
+/* choosing its tools */
+.l7q-pick{position:fixed;left:24px;top:160px;z-index:59;display:flex;flex-direction:column;width:340px;max-width:calc(100vw - 8px);max-height:calc(100vh - 120px);border:1px solid #9fb2c0;border-radius:6px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);color:#1d3a4f;font-size:12.5px;user-select:none}
+.l7q-pick[hidden]{display:none}
+.l7q-pick:focus{outline:none}
+.l7q-pick header,.l7q-pick footer{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px}
+.l7q-pick header{border-bottom:1px solid #dde5eb;font-size:13px}
+.l7q-pick footer{border-top:1px solid #dde5eb}
+.l7q-pick footer button{height:26px;padding:0 12px;border:1px solid #9fb2c0;border-radius:4px;background:#f4f7f9;color:#1d3a4f;font:inherit;cursor:pointer}
+.l7q-pick footer button:hover{border-color:#3b8fc4;background:#e6eff5}
+.l7q-pick footer .l7q-pick-done,.l7q-pick footer .l7q-pick-done:hover{border-color:#1b7fc0;background:#1b7fc0;color:#fff}
+.l7q-pick-x{width:24px;height:22px;padding:0;border:1px solid transparent;border-radius:3px;background:transparent;font-size:15px;line-height:1;cursor:pointer}
+.l7q-pick-x:hover{border-color:#d64545;background:#d64545;color:#fff}
+.l7q-pick-body{flex:1;min-height:0;overflow:auto;padding:2px 6px 6px}
+.l7q-pick h4{margin:8px 4px 3px;font-size:11px;font-weight:600;color:#5b7488}
+.l7q-pick .l7q-mine{padding-bottom:4px;border-bottom:1px solid #dde5eb}
+.l7q-pick .l7q-empty{margin:4px 6px;color:#5b7488}
+.l7q-row{display:flex;align-items:center;gap:8px;min-height:30px;padding:1px 4px;border-radius:4px}
+label.l7q-row{cursor:pointer}
+.l7q-row:hover{background:#dfeef8}
+.l7q-row input{margin:0;flex:none}
+.l7q-row button{display:inline-flex;align-items:center;justify-content:center;width:24px;height:22px;min-height:0;padding:0;border:1px solid #c3cdd4;border-radius:3px;background:#f8f9fa;font-size:10px;cursor:pointer;flex:none}
+.l7q-row button:disabled{opacity:.35;cursor:default}
+.l7q-row .l7q-remove:hover{border-color:#d64545;background:#d64545;color:#fff}
+.l7q-pick-icon{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;flex:none;color:#176a91}
+.l7q-pick-icon svg{width:22px;height:22px}
+.l7q-pick-icon .palette-letter{font-size:15px;line-height:18px}
+.l7q-pick-icon .l7q-letter{font-size:10px}
+.l7q-pick-icon.l7q-tool svg.l7i{width:20px;height:20px;padding:2px;border:1px solid #c3ced8;border-radius:5px;box-sizing:content-box;background-color:#f1f4f7}
+.l7q-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.ui-dark .l7q-pick{border-color:#33404f;background:#1b232d;color:#e6edf4;box-shadow:0 10px 28px rgba(0,0,0,.6)}
+body.ui-dark .l7q-pick header,body.ui-dark .l7q-pick footer,body.ui-dark .l7q-pick .l7q-mine{border-color:#2b333d}
+body.ui-dark .l7q-pick h4,body.ui-dark .l7q-pick .l7q-empty{color:#8d98a7}
+body.ui-dark .l7q-row:hover{background:#26364a}
+body.ui-dark .l7q-row button{border-color:#323c48;background:#232b35;color:#e4e9f0}
+body.ui-dark .l7q-pick-x{color:#e4e9f0}
+body.ui-dark .l7q-pick footer button{border-color:#3a434e;background:#232b35;color:#e4e9f0}
+body.ui-dark .l7q-pick footer button:hover{border-color:#3d9bff;background:#26364a}
+body.ui-dark .l7q-pick footer .l7q-pick-done,body.ui-dark .l7q-pick footer .l7q-pick-done:hover{border-color:#3d9bff;background:#1f5f9e;color:#fff}
+body.ui-dark .l7q-pick-icon{color:#7cc4ef}
+body.ui-dark .l7q-pick .l7q-tool svg:not(.l7i){stroke:#d9e2ea}
+/* the View menu's item: a tick while the bar is shown */
+[data-l7q-toggle][aria-checked="true"]::before{content:"✓ ";color:#1b7fc0}
