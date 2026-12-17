@@ -1,10 +1,10 @@
 {
  "product": "LEVEL7 CAD MTM Admin",
  "kind": "admin-ui",
- "version": "1.8.1",
- "core": "1.8.0",
- "notes": "وصف أقصر في صفحة «حد الإنتاج».",
- "dir": "level7-cad/admin/v/1.8.1/ui",
+ "version": "1.9.0",
+ "core": "1.9.0",
+ "notes": "1.9.0: برنامج المدير بكود مشوَّش",
+ "dir": "level7-cad/admin/v/1.9.0/ui",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "admin.js",
-   "sha256": "9654e7e494dba8016f528e3ac0075a3a4c8a90ac618a9f0768c1c0a03e89d4a8",
-   "size": 42743
+   "sha256": "cace96fa73cd3a81ed43f0d9afcf7e337e25344cd74eddfe7a663d6ed648ffbd",
+   "size": 65529
   },
   {
    "path": "admin.css",
@@ -33,7 +33,7 @@
   },
   {
    "path": "ui-version.json",
-   "sha256": "fd6bbe47bb9c28baa6bfa96bb17646a1cc05d77be8a91515dc3ea857ab3ca701",
+   "sha256": "d1ba6e28c3217a56dc3fb24923dd49bf4f7c013c617877b66797e25eae47688c",
    "size": 42
   }
  ]
