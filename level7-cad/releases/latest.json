@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.342",
- "notes": "شريط أدوات عائم مثل GRAFIS (عرض ← الشريط العائم): تضع فيه أدواتك الكثيرة الاستخدام وتحرّكه في أي مكان",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.342/app",
+ "version": "0.9.343",
+ "notes": "النوتش يبدأ من خط القص الخارجي، ومنه عند زوايا خط الخياطة الداخلة في القطعة",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.343/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "0029503ceca1f0031c8ff9d6fcd08966c9d675a3f74a284572791a52b407042c",
-   "size": 221593
+   "sha256": "9cc089439a6e0ef4783fbdd6390f2ecdb976454442eb2b79cf302e0c7e866a92",
+   "size": 223716
   },
   {
    "path": "assets/icon.ico",
@@ -160,13 +160,13 @@
    "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-DHqlsnO4.js",
-   "sha256": "b3db0b1ccfbc611ad73b0b097007218d154cb550f2865459737a6f49ed01f20d",
-   "size": 1065056
+   "path": "assets/l7design/assets/index-l74BfqT2.js",
+   "sha256": "73c714640820b2b34e033da7bbbaddb9c4cbdcaa58faaf9826af476f0ffff8f8",
+   "size": 1066385
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "6c2e154e973bdd6ca5d5e58c7980e884a03cea2d9ce8b89f046aa45fc9c50d86",
+   "sha256": "e13571bbaf17a54b8997a5f52793d58047e85680b9a2fd67bb611947893a8386",
    "size": 4097
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "path": "desktop/cli/level7.cjs",
-   "sha256": "70c034856fd9c5637663c40407c60c2ffece23be6248f271ecc08f036a848e87",
-   "size": 148588
+   "sha256": "78970a87e509b40dff9a06df05221bb393c54f52067a7d8af798d2b9136881b8",
+   "size": 150118
   },
   {
    "path": "desktop/license.cjs",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "6346d58a56564629fff65993c0b04ddb92ad171ee372dde76549f90751f44492",
+   "sha256": "8eb2be27c521ba787edffdabd1185492a4a4e204f8365db40ebc01bc1a5205a6",
    "size": 301
   },
   {
