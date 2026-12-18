@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.344",
- "notes": "حذف الكيرف أو الخط لا يترك نقاطاً مكانه، ونافذة القيم تبقى مع الكيرف عند تعديل نقاطه بشريطه",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.344/app",
+ "version": "0.9.345",
+ "notes": "قائمة البارتات وشريط البارتات يبقيان في مكانهما عند اختيار بارت، والزاوية المستديرة وقطع الزاوية يعملان بين كيرف وخط",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.345/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "64be2e7cd5b94c94ab19f267a19e660f1093b9471f890de17431078f3edf15a7",
-   "size": 225590
+   "sha256": "c6a199b948421c9b4fe51f4ff7f4fe3a144663a94dad76926c2cfa2a90b1af6d",
+   "size": 228754
   },
   {
    "path": "assets/icon.ico",
@@ -160,13 +160,13 @@
    "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-MdXQFIVv.js",
-   "sha256": "e7d34c1857c202bf9a70b0c2493ad4dc3072181287da6ccaef4338d7dab36f6e",
-   "size": 1070199
+   "path": "assets/l7design/assets/index-CRNWWhX7.js",
+   "sha256": "168f57f05d5ae41b39e602675ef300c04e4900c94d677be852329b370b5b0c69",
+   "size": 1087908
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "5ad657c3ffdf0a957f420cc156a10f017a95bb3c8b33197b8684791470366798",
+   "sha256": "8effda21cd20957d03fc73dba4e1e91dbc638ef842a8b9d2df5c0860c8c39df5",
    "size": 4097
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "path": "desktop/cli/level7.cjs",
-   "sha256": "78970a87e509b40dff9a06df05221bb393c54f52067a7d8af798d2b9136881b8",
-   "size": 150118
+   "sha256": "735246cc28a2071464ccf42be34e842bcd61299b9c2fb8bfa471af91ecb2e575",
+   "size": 163741
   },
   {
    "path": "desktop/license.cjs",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "c8e3d8fdfa281b23986475fc18d1ab9ae7a624dded9cd3858cc7acf8ba95e818",
+   "sha256": "2c534bf96bcead3d58510efb78b59fb1bfdbc44d31e74daebd327992ab682d77",
    "size": 301
   },
   {
