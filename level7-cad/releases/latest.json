@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.343",
- "notes": "النوتش يبدأ من خط القص الخارجي، ومنه عند زوايا خط الخياطة الداخلة في القطعة",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.343/app",
+ "version": "0.9.344",
+ "notes": "حذف الكيرف أو الخط لا يترك نقاطاً مكانه، ونافذة القيم تبقى مع الكيرف عند تعديل نقاطه بشريطه",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.344/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "9cc089439a6e0ef4783fbdd6390f2ecdb976454442eb2b79cf302e0c7e866a92",
-   "size": 223716
+   "sha256": "64be2e7cd5b94c94ab19f267a19e660f1093b9471f890de17431078f3edf15a7",
+   "size": 225590
   },
   {
    "path": "assets/icon.ico",
@@ -160,13 +160,13 @@
    "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-l74BfqT2.js",
-   "sha256": "73c714640820b2b34e033da7bbbaddb9c4cbdcaa58faaf9826af476f0ffff8f8",
-   "size": 1066385
+   "path": "assets/l7design/assets/index-MdXQFIVv.js",
+   "sha256": "e7d34c1857c202bf9a70b0c2493ad4dc3072181287da6ccaef4338d7dab36f6e",
+   "size": 1070199
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "e13571bbaf17a54b8997a5f52793d58047e85680b9a2fd67bb611947893a8386",
+   "sha256": "5ad657c3ffdf0a957f420cc156a10f017a95bb3c8b33197b8684791470366798",
    "size": 4097
   },
   {
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "8eb2be27c521ba787edffdabd1185492a4a4e204f8365db40ebc01bc1a5205a6",
+   "sha256": "c8e3d8fdfa281b23986475fc18d1ab9ae7a624dded9cd3858cc7acf8ba95e818",
    "size": 301
   },
   {
