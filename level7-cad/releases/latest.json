@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.345",
- "notes": "قائمة البارتات وشريط البارتات يبقيان في مكانهما عند اختيار بارت، والزاوية المستديرة وقطع الزاوية يعملان بين كيرف وخط",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.345/app",
+ "version": "0.9.346",
+ "notes": "بارتات الجروب تأخذ مساحة أقل في «إظهار كل البارتات»: القطع الصغيرة تقف تحت بعضها بجانب الكبيرة",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.346/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "c6a199b948421c9b4fe51f4ff7f4fe3a144663a94dad76926c2cfa2a90b1af6d",
-   "size": 228754
+   "sha256": "b6148cc940b3a3ca349e6a89ea6c5fe3a21d10ae62e015161f043c506ca73681",
+   "size": 231018
   },
   {
    "path": "assets/icon.ico",
@@ -160,13 +160,13 @@
    "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-CRNWWhX7.js",
-   "sha256": "168f57f05d5ae41b39e602675ef300c04e4900c94d677be852329b370b5b0c69",
-   "size": 1087908
+   "path": "assets/l7design/assets/index-CvQopGUt.js",
+   "sha256": "8a509ed01f9a6f0bd8707af6307ece2065e516990fc956c9c5ef56b0f87d0352",
+   "size": 1099308
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "8effda21cd20957d03fc73dba4e1e91dbc638ef842a8b9d2df5c0860c8c39df5",
+   "sha256": "544c2f3d439b8a4b59e684cc78eace81e2324d7bafcde23e0e527598d6dfaacf",
    "size": 4097
   },
   {
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "2c534bf96bcead3d58510efb78b59fb1bfdbc44d31e74daebd327992ab682d77",
+   "sha256": "34e1abbeac1809d1140b4c8d6a6cafd63b408c79208aedc90670829fa3936446",
    "size": 301
   },
   {
