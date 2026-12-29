@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.346",
- "notes": "بارتات الجروب تأخذ مساحة أقل في «إظهار كل البارتات»: القطع الصغيرة تقف تحت بعضها بجانب الكبيرة",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.346/app",
+ "version": "0.9.347",
+ "notes": "دوران القطعة بالدرجة: خانة جديدة للبارت في نافذة البارتات تحدد دورانه في الماركر (90 أو 180 أو أي ميل)، وتنتقل إلى LEVEL7 Nesting 2.0.61",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.347/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "b6148cc940b3a3ca349e6a89ea6c5fe3a21d10ae62e015161f043c506ca73681",
-   "size": 231018
+   "sha256": "57b63e083316acd2b0b7b35505dc3ba383a89288731e8fe7ac1848d66b05245d",
+   "size": 233229
   },
   {
    "path": "assets/icon.ico",
@@ -155,18 +155,18 @@
    "size": 4102
   },
   {
+   "path": "assets/l7design/assets/index-BAGmhsci.js",
+   "sha256": "46145ba122f41de2d7c085a59a03e988af95e26ffac6d87bfd39e8198c6be624",
+   "size": 1104273
+  },
+  {
    "path": "assets/l7design/assets/index-BIvXHXNo.css",
    "sha256": "335e7e006b3ea5a8db17e19e63ba92b07d443876c3df0915c5eb887dafa86e77",
    "size": 71826
   },
   {
-   "path": "assets/l7design/assets/index-CvQopGUt.js",
-   "sha256": "8a509ed01f9a6f0bd8707af6307ece2065e516990fc956c9c5ef56b0f87d0352",
-   "size": 1099308
-  },
-  {
    "path": "assets/l7design/index.html",
-   "sha256": "544c2f3d439b8a4b59e684cc78eace81e2324d7bafcde23e0e527598d6dfaacf",
+   "sha256": "e436ccb2ddd17819087f31c3c81e814a9a00b3108b13bca096b491dd9d6678ce",
    "size": 4097
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "path": "desktop/cli/level7.cjs",
-   "sha256": "735246cc28a2071464ccf42be34e842bcd61299b9c2fb8bfa471af91ecb2e575",
-   "size": 163741
+   "sha256": "07b9fc8063a96ddc655e5d8f617b90ee209a3de44fcb21be586c81fe73170787",
+   "size": 165994
   },
   {
    "path": "desktop/license.cjs",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "34e1abbeac1809d1140b4c8d6a6cafd63b408c79208aedc90670829fa3936446",
+   "sha256": "cb68c2f4db2e06f204fd86fe616e93125915d32e93548e7735ca757a872f4897",
    "size": 301
   },
   {
@@ -526,8 +526,8 @@
   },
   {
    "path": "src/l7-lang-dict.js",
-   "sha256": "2904325aee37e86f1c54cb718edc8dcaed2d270d948f4d56e4979a998beb3ee0",
-   "size": 226344
+   "sha256": "89c9c093742a06d2da64627222e1483357d767b131991813b9e71f752d058f34",
+   "size": 228490
   },
   {
    "path": "src/l7-lang.js",
