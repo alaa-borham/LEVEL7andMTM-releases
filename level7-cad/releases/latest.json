@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.347",
- "notes": "دوران القطعة بالدرجة: خانة جديدة للبارت في نافذة البارتات تحدد دورانه في الماركر (90 أو 180 أو أي ميل)، وتنتقل إلى LEVEL7 Nesting 2.0.61",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.347/app",
+ "version": "0.9.348",
+ "notes": "دوران القطعة بمعناه الجديد (0 حرة في كل الاتجاهات، 90 يميناً أو يساراً، 180 نصف دورة)، والمسافة في الماركر كما تُكتب، وقماش القطعة يتبع قماش البارت، والعدد «للموديل» هو ما يصل إلى التعشيق. يُحدَّث مع LEVEL7 Nesting 2.0.63 و LEVEL7 MTM 2.0.72",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.348/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "57b63e083316acd2b0b7b35505dc3ba383a89288731e8fe7ac1848d66b05245d",
-   "size": 233229
+   "sha256": "812a418ebcfa6e1f6473c072b123daa6dfe3da32096ffe09ebeb5d803ac132ba",
+   "size": 243554
   },
   {
    "path": "assets/icon.ico",
@@ -155,18 +155,18 @@
    "size": 4102
   },
   {
-   "path": "assets/l7design/assets/index-BAGmhsci.js",
-   "sha256": "46145ba122f41de2d7c085a59a03e988af95e26ffac6d87bfd39e8198c6be624",
-   "size": 1104273
+   "path": "assets/l7design/assets/index-CIPpmlgk.js",
+   "sha256": "0bd422ec7dddc1935e76499ee28496ddeb98aabd2a481691ad0b09ec8b9aaf10",
+   "size": 1133743
   },
   {
-   "path": "assets/l7design/assets/index-BIvXHXNo.css",
-   "sha256": "335e7e006b3ea5a8db17e19e63ba92b07d443876c3df0915c5eb887dafa86e77",
-   "size": 71826
+   "path": "assets/l7design/assets/index-CT0j1X1Z.css",
+   "sha256": "9452317bb2971ffd491354b67eed85ed8eb12a4822e087fbbc68279c2686ce46",
+   "size": 72021
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "e436ccb2ddd17819087f31c3c81e814a9a00b3108b13bca096b491dd9d6678ce",
+   "sha256": "243259c24b8495a018d6157eb585e01dcbc1576fa450a4f71ec62911791246be",
    "size": 4097
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "path": "desktop/cli/level7.cjs",
-   "sha256": "07b9fc8063a96ddc655e5d8f617b90ee209a3de44fcb21be586c81fe73170787",
-   "size": 165994
+   "sha256": "30c28b4bb8df60ef248a93e84fd4530300194fa3c0bc2b2055666d208d08c5aa",
+   "size": 166971
   },
   {
    "path": "desktop/license.cjs",
@@ -261,7 +261,7 @@
   },
   {
    "path": "package.json",
-   "sha256": "cb68c2f4db2e06f204fd86fe616e93125915d32e93548e7735ca757a872f4897",
+   "sha256": "ab92d62dfd4e290477a09e7853cc7b8573b9253a4e520f64a80b2b949fc72232",
    "size": 301
   },
   {
@@ -506,8 +506,8 @@
   },
   {
    "path": "src/l7-design-mode.js",
-   "sha256": "93db12900c16bd183c81c3d147ae1907559daef88acd98ea3dd3cb21b37d0906",
-   "size": 91761
+   "sha256": "066e8b1ec01749c70944c1adf02534ccc2e7aa7fb6e31140423b6cf3d1c3ccac",
+   "size": 91743
   },
   {
    "path": "src/l7-float-bar.css",
@@ -526,8 +526,8 @@
   },
   {
    "path": "src/l7-lang-dict.js",
-   "sha256": "89c9c093742a06d2da64627222e1483357d767b131991813b9e71f752d058f34",
-   "size": 228490
+   "sha256": "e2d880c40ea4b9814ac01a012754b240b3adbc1bc0a850a457143bf975be4adb",
+   "size": 233564
   },
   {
    "path": "src/l7-lang.js",
