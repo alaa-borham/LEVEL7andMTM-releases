@@ -1,8 +1,8 @@
 {
  "product": "LEVEL7 and MTM",
- "version": "0.9.348",
- "notes": "دوران القطعة بمعناه الجديد (0 حرة في كل الاتجاهات، 90 يميناً أو يساراً، 180 نصف دورة)، والمسافة في الماركر كما تُكتب، وقماش القطعة يتبع قماش البارت، والعدد «للموديل» هو ما يصل إلى التعشيق. يُحدَّث مع LEVEL7 Nesting 2.0.63 و LEVEL7 MTM 2.0.72",
- "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.348/app",
+ "version": "0.9.349",
+ "notes": "ملفات AAMA (Ctrl+E ولكل المقاسات) تكتب كل بارتات الإنتاج بأعدادها ومعكوسها ودورانها، و«إرسال إلى LEVEL7 Nesting» يرسل عرض القماش والمسافة بين القطع، و«DXF لبرنامج تعشيق آخر» يتبع نسبة المقاسات، وسؤال واحد بثلاثة أزرار (حفظ، بدون حفظ، رجوع) قبل أن يُستبدل تصميم فيه عمل غير محفوظ، والعين تخفي البارت في العرضين. يُحدَّث مع LEVEL7 Nesting 2.0.64 و LEVEL7 MTM 2.0.73",
+ "baseUrl": "https://raw.githubusercontent.com/alaa-borham/LEVEL7andMTM-releases/main/level7-cad/releases/v/0.9.349/app",
  "files": [
   {
    "path": "README-ar.md",
@@ -16,8 +16,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "812a418ebcfa6e1f6473c072b123daa6dfe3da32096ffe09ebeb5d803ac132ba",
-   "size": 243554
+   "sha256": "3c1f0785d3bc2642d7d03680f8e2ba08c3abe1133c00d76bfa6d40767700d4fb",
+   "size": 247805
   },
   {
    "path": "assets/icon.ico",
@@ -155,18 +155,18 @@
    "size": 4102
   },
   {
-   "path": "assets/l7design/assets/index-CIPpmlgk.js",
-   "sha256": "0bd422ec7dddc1935e76499ee28496ddeb98aabd2a481691ad0b09ec8b9aaf10",
-   "size": 1133743
+   "path": "assets/l7design/assets/index-CsIOdIiL.js",
+   "sha256": "52e169c340c7fb62b825b7b79e61082e58177c8eb408f8c947523f94806a7842",
+   "size": 1144497
   },
   {
-   "path": "assets/l7design/assets/index-CT0j1X1Z.css",
-   "sha256": "9452317bb2971ffd491354b67eed85ed8eb12a4822e087fbbc68279c2686ce46",
-   "size": 72021
+   "path": "assets/l7design/assets/index-DOlARhR4.css",
+   "sha256": "399a3426b6d841f97457d71c4a653ebb324d82d9f366ab22d63b3db0a5e8edfc",
+   "size": 72587
   },
   {
    "path": "assets/l7design/index.html",
-   "sha256": "243259c24b8495a018d6157eb585e01dcbc1576fa450a4f71ec62911791246be",
+   "sha256": "eea68fea7ffebe7a47e64620c3d4a160dceeca125356416d91a46fc30d51bb97",
    "size": 4097
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "path": "desktop/cli/level7.cjs",
-   "sha256": "30c28b4bb8df60ef248a93e84fd4530300194fa3c0bc2b2055666d208d08c5aa",
-   "size": 166971
+   "sha256": "3e9014188c1b461353a029f64a19af1b8ae6562cad7524e0a5e9f201e6d42679",
+   "size": 167602
   },
   {
    "path": "desktop/license.cjs",
@@ -256,12 +256,12 @@
   },
   {
    "path": "native.html",
-   "sha256": "5981df0d076d3ca09d385f70ec76ad7b50fb85c2fbcac6a4a6e8b1e0dd8c8818",
-   "size": 68925
+   "sha256": "7898ae11459c5a7c4d714f1180b823905e3992feaf7dcc86ef1c44d760e9c8cc",
+   "size": 68936
   },
   {
    "path": "package.json",
-   "sha256": "ab92d62dfd4e290477a09e7853cc7b8573b9253a4e520f64a80b2b949fc72232",
+   "sha256": "6e462c76c674b163aebd6d081b5b4c43c552db40cc0419dbf69345882ee7a468",
    "size": 301
   },
   {
@@ -506,8 +506,8 @@
   },
   {
    "path": "src/l7-design-mode.js",
-   "sha256": "066e8b1ec01749c70944c1adf02534ccc2e7aa7fb6e31140423b6cf3d1c3ccac",
-   "size": 91743
+   "sha256": "1ff7a4b00f12335158974fabfc905ea86486994ed3ba18c574693bdba428bd8b",
+   "size": 92606
   },
   {
    "path": "src/l7-float-bar.css",
@@ -526,8 +526,8 @@
   },
   {
    "path": "src/l7-lang-dict.js",
-   "sha256": "e2d880c40ea4b9814ac01a012754b240b3adbc1bc0a850a457143bf975be4adb",
-   "size": 233564
+   "sha256": "1452e81a7ca18c769bcc19c2761e175440301dd47da7ef91d2bc44caaf05d5ee",
+   "size": 243143
   },
   {
    "path": "src/l7-lang.js",
@@ -1681,8 +1681,8 @@
   },
   {
    "path": "src/ui-design-0118.css",
-   "sha256": "364edef49c04216935ede5e06b5dd0596affaf6274676ad3ae5cdb882ea8c7e5",
-   "size": 23448
+   "sha256": "3c1f076aeb04cb6ed1467d275de617639e1141950b45389d5fb354c691e22c56",
+   "size": 23799
   },
   {
    "path": "src/ui-guide-0113.js",
